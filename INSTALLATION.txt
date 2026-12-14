@@ -1,0 +1,26 @@
+RITUEL — un jour à la fois
+Version 1.0, application web gratuite, sans compte.
+
+1. ESSAI SUR ORDINATEUR
+Ouvrir index.html dans un navigateur. Les habitudes et leur suivi sont sauvegardés localement si le navigateur autorise le stockage des fichiers locaux. Les notifications système et l'installation ne sont pas disponibles de cette manière. L'export .ics reste accessible.
+
+2. INSTALLATION SUR IPHONE (GRATUITE)
+Pour une adresse HTTPS et une application installable, publier le contenu de ce dossier sur un hébergement statique gratuit, par exemple GitHub Pages :
+- Créer un compte GitHub gratuit si nécessaire : https://github.com/
+- Créer un nouveau dépôt public nommé rituel (ne pas y déposer vos sauvegardes personnelles).
+- Add file > Upload files : téléverser index.html, manifest.webmanifest, sw.js, icon-192.png et icon-512.png directement à la racine du dépôt. Commit changes.
+- Settings > Pages > Build and deployment > Deploy from a branch > main > / (root) > Save.
+- Lorsque GitHub Pages affiche l'adresse du site, l'ouvrir dans Safari sur l'iPhone.
+- Partager > Sur l'écran d'accueil > Ajouter. Suivre ensuite les habitudes depuis l'icône Rituel.
+Le code est public sur GitHub, mais les habitudes saisies sont stockées localement dans le navigateur, pas dans le dépôt. Le cache hors ligne se met en place après le premier chargement en ligne.
+Guide officiel : https://docs.github.com/fr/pages/getting-started-with-github-pages/creating-a-github-pages-site
+
+3. RAPPELS
+Dans chaque habitude, choisir une heure. Dans Réglages, autoriser les notifications si le navigateur le permet. Les alertes générées par Rituel nécessitent que l'application soit active à l'heure prévue ; pas de serveur push ni d'alertes autonomes en arrière-plan.
+Pour des rappels lorsque Rituel est fermée : Réglages > Exporter mes rappels (.ics). Importer ce fichier dans un calendrier compatible (par exemple Calendrier sur Mac, puis synchroniser avec l'iPhone via iCloud si disponible). Vérifier que les alertes et la synchronisation sont activées. Les événements récurrents suivent les jours et heures choisis. Les événements du calendrier ne se désactivent pas automatiquement lorsqu'une habitude est cochée. Après changement des rappels, retirer les anciens événements puis réimporter.
+
+4. DONNÉES
+Aucune synchronisation automatique entre appareils. Exporter une sauvegarde JSON dans Réglages, puis la restaurer sur l'autre appareil si nécessaire. Effacer les données du navigateur peut supprimer le suivi. L'édition des jours d'une habitude recalcule les statistiques passées à partir des jours actuellement configurés.
+
+
+VERSION 1.1 — Mon design : six thèmes à choisir dans Réglages. Le thème est sauvegardé avec les habitudes. Pour mettre à jour un site existant, remplace les fichiers à la même adresse, puis ferme et rouvre Rituel. Exporte une sauvegarde avant toute mise à jour. Pour un fichier HTML local ouvert à un autre chemin, importe la sauvegarde de la version précédente.
